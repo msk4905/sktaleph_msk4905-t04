@@ -3868,5 +3868,50 @@
     "fetched_at": "2026-12-14T13:31:58.740Z",
     "record_timezone": "Asia/Seoul",
     "record_date": "2026-12-14"
+  },
+  {
+    "signal_id": "bitcoin-usd",
+    "normalized_value": 45485,
+    "unit": "USD",
+    "source_name": "CoinGecko",
+    "source_url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd",
+    "source_observed_at": "2026-12-15T19:12:11.000Z",
+    "fetched_at": "2026-12-15T19:12:31.935Z",
+    "record_timezone": "Asia/Seoul",
+    "record_date": "2026-12-16"
+  },
+  {
+    "signal_id": "crypto-fear-greed-index",
+    "normalized_value": 5,
+    "unit": "점",
+    "value_classification": "Extreme Fear",
+    "source_name": "Alternative.me Fear & Greed Index",
+    "source_url": "https://api.alternative.me/fng/",
+    "source_observed_at": "2026-12-15T00:00:00.000Z",
+    "fetched_at": "2026-12-15T19:12:31.935Z",
+    "record_timezone": "Asia/Seoul",
+    "record_date": "2026-12-16"
+  },
+  {
+    "signal_id": "ethereum-usd",
+    "normalized_value": 1406.88,
+    "unit": "USD",
+    "source_name": "CoinGecko",
+    "source_url": "https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd",
+    "source_observed_at": "2026-12-15T19:12:11.000Z",
+    "fetched_at": "2026-12-15T19:12:31.935Z",
+    "record_timezone": "Asia/Seoul",
+    "record_date": "2026-12-16"
+  },
+  {
+    "signal_id": "ripple-usd",
+    "normalized_value": 0.752512,
+    "unit": "USD",
+    "source_name": "CoinGecko",
+    "source_url": "https://api.coingecko.com/api/v3/simple/price?ids=ripple&vs_currencies=usd",
+    "source_observed_at": "2026-12-15T19:12:11.000Z",
+    "fetched_at": "2026-12-15T19:12:31.935Z",
+    "record_timezone": "Asia/Seoul",
+    "record_date": "2026-12-16"
   }
 ]
